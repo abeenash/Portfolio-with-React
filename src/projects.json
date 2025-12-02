@@ -1,0 +1,85 @@
+[
+    {
+        "id": 1,
+        "title": "Mood Journaling",
+        "description": "How you feelin' today? Come, express while journaling with Abhi. Share your emotions and the descriptive way of expressing your emotions. It will be fun, trust me!",
+        "imageUrl": "https://placehold.co/600x400/0284C7/E0F2FE?text=Mood+Journal",
+        "projectUrl": "/mood-journal",
+        "githubUrl": "#",
+        "tags": [
+            "React",
+            "API",
+            "Styled Components",
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Interactive Weather Dashboard",
+        "description": "Displays real-time weather information and forecasts for any location using a third-party weather API. Features dynamic charts.",
+        "imageUrl": "https://placehold.co/600x400/7C3AED/F3E8FF?text=Weather+App",
+        "projectUrl": "/weather-checker",
+        "githubUrl": "#",
+        "tags": [
+            "JavaScript",
+            "API",
+            "Charts.js",
+            "Responsive"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Personal Portfolio Website",
+        "description": "The very website you are browsing! A showcase of my skills and projects, built with React and Tailwind CSS.",
+        "imageUrl": "https://placehold.co/600x400/10B981/D1FAE5?text=Portfolio",
+        "projectUrl": "#",
+        "githubUrl": "#",
+        "tags": [
+            "React",
+            "Tailwind CSS",
+            "Portfolio",
+            "Lucide Icons"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Expense Tracker App",
+        "description": "See where your money goes. Your chic expense guide.",
+        "imageUrl": "https://placehold.co/600x400/12B8C5/D1EAD4?text=Expense+Tracker",
+        "projectUrl": "/expense-tracker",
+        "githubUrl": "#",
+        "tags": [
+            "React",
+            "Local Storage",
+            "Productivity"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "E-commerce Mockup",
+        "description": "A front-end prototype for an e-commerce site, focusing on UI/UX best practices and responsive design.",
+        "imageUrl": "https://placehold.co/600x400/A3C5E1/F3E8FF?text=E-commerce+UI",
+        "projectUrl": "#",
+        "githubUrl": "#",
+        "tags": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "UI/UX"
+        ]
+    },
+    {
+        "id": 6,
+        "title": "Recipe Finder",
+        "description": "Helps users discover new recipes based on ingredients they have on hand. Integrates with a recipe API.",
+        "imageUrl": "https://placehold.co/600x400/B123D1/E2E8F0?text=Recipe+Finder",
+        "projectUrl": "#",
+        "githubUrl": "#",
+        "tags": [
+            "React",
+            "API",
+            "Styled Components",
+            "Food"
+        ]
+    }
+]
