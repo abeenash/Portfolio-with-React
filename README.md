@@ -1,1 +1,1 @@
-Dive into the portfolio I have build using React and Vite that showcases my collection of mini-projects and skills. 
+Khas ramro ta laagena tara teipani 2024 ma gareko kaam ramailo laagxa herda. Vercel ma deploy gareko: abeenash.vercel.app 
